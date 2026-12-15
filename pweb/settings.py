@@ -79,8 +79,10 @@ WSGI_APPLICATION = 'pweb.wsgi.application'
 # https://docs.djangoproject.com/en/4.2/ref/settings/#databases
 
 DATABASES = {
-   'default': dj_database_url.parse('postgresql://neondb_owner:npg_nuv4bsP3xHXa@ep-noisy-band-b6w9rayt-pooler.c-2.sa-east-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require')
+   'default': dj_database_url.parse("postgresql://neondb_owner:npg_ew2AU7iXOhky@ep-long-tooth-awizkh2l-pooler.c-12.us-east-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require")
 }
+
+
 
 
 
